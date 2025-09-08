@@ -1,3 +1,3 @@
 # Holden's Tech Journal
 ## Course Journal
-* [[NET-330]]
+* [[Lab 2-1 Subnet Design]]
