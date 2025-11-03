@@ -5,5 +5,6 @@
 * [[Lab 4‐1 Small Enterprise Lab]]
 * [[Lab 5‐1: Small Enterprise‐Class Lab]]
 * [[Lab 5‐1 Static NAT]]
+* [[Lab 6‐2 NAT PAT]]
 
 
