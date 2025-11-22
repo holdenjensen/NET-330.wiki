@@ -6,5 +6,8 @@
 * [[Lab 5‐1: Small Enterprise‐Class Lab]]
 * [[Lab 5‐1 Static NAT]]
 * [[Lab 6‐2 NAT PAT]]
+* [[Lab 8‐1B OSPF PT Activity]]
+
+
 
 
