@@ -7,6 +7,8 @@
 * [[Lab 5‐1 Static NAT]]
 * [[Lab 6‐2 NAT PAT]]
 * [[Lab 8‐1B OSPF PT Activity]]
+* [[9‐2 Build a Network Challenge 2‐ BGP]]
+
 
 
 
